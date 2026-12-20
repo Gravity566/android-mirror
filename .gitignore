@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Mac app build output
+.build/
+AndroidMirror.app/
+*.xcodeproj/xcuserdata/
+
+# Android build output and local settings
+AndroidCompanion/.gradle/
+AndroidCompanion/build/
+AndroidCompanion/app/build/
+AndroidCompanion/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Old English-only snapshot kept locally (git history replaces it)
+english-backup/
+
+# Editors
+.idea/
+.vscode/
+AndroidCompanion/.kotlin/
