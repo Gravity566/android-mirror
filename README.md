@@ -4,6 +4,17 @@ Use your Android phone from your Mac, like iPhone Mirroring, and see your Mac on
 
 **Languages:** English and Uzbek (Latin). Switch any time in both apps.
 
+## Download
+
+Get both apps from the [latest release](https://github.com/Gravity566/android-mirror/releases/latest):
+
+| File | For | Needs |
+|---|---|---|
+| `AndroidMirror-1.0.0-mac.zip` | Mac app | Apple silicon Mac (M1 or newer), macOS 13+ |
+| `android-mirror-1.0.0.apk` | Phone app | Android 8+ |
+
+The Mac app is not signed by an Apple developer account, so on first launch **right-click it, choose Open, then click Open**. The release page has the full install steps and checksums. Intel Mac or want to change the code? Build it yourself below.
+
 ## What it does
 
 | On your Mac | How |
